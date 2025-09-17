@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akash Singh — Frontend/Android Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Animation libs (CDN) -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.39/bundled/lenis.min.js"
+    ></script>
+    <script defer src="https://unpkg.com/split-type"></script>
+
+    <!-- App -->
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+
+    <header id="top">
+      <nav>
+        <h1 style="color: white; font-family: 'Times New Roman', Times, serif">
+          Portfolio
+        </h1>
+
+        <button id="btn" aria-label="Toggle menu">☰</button>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#socials">Professional</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certs">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="s-container" id="hero" aria-label="Hero">
+        <div class="icons" aria-hidden="true">
+          <span class="line"></span>
+          <a href="#socials" title="Professional">Pro</a>
+          <a href="#projects" title="Projects">Prj</a>
+          <a href="#contact" title="Contact">CT</a>
+        </div>
+
+        <div class="image">
+          <!-- Replace with your photo -->
+          <img src="images\selfpic01.jpg" alt="Akash Singh portrait" />
+        </div>
+
+        <div class="content">
+          <h1 class="title">
+            I’m <span>Akash Singh</span><br />
+            Frontend / Android Developer
+          </h1>
+          <p class="subtitle">
+            <!-- Building sleek web UIs and modern Android apps. -->
+             AI/ML Engineer with Full‑Stack and Android Expertise
+             
+          </p>
+          <p class="description">
+            I’m a Data Scientist and Machine Learning Engineer focused on building real-world AI features end‑to‑end—data ingestion and preprocessing, feature engineering, classical ML and deep learning, rigorous evaluation, and deployment through scalable web services and Android apps. I work primarily in Python (pandas, NumPy, scikit‑learn, TensorFlow/PyTorch,others), ship APIs with FastAPI/Flask, and create frontends with React and Android (Kotlin/Jetpack). My strengths include translating ambiguous problems into measurable experiments, optimizing models for both accuracy and latency, and integrating ML into production systems with CI/CD and monitoring. I enjoy owning the full stack—from data to UX—to deliver products that users love and businesses trust.
+          </p>
+          <div class="buttons">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROFESSIONAL SOCIALS -->
+      <section
+        class="social-bar"
+        id="socials"
+        aria-label="Professional Socials"
+      >
+        <div class="header">
+          <h3>Connect</h3>
+          <h1>Professional</h1>
+        </div>
+        <div class="socials-wrapper">
+          <a class="pro-btn email" href="mailto:caks8431@gmail.com">Email</a>
+          <a class="pro-btn phone" href="https://www.hackerrank.com/profile/AKASH2330540_A">Hackerrank</a>
+          <a
+            class="pro-btn linkedin"
+            href="https://www.linkedin.com/in/akashsingh83"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+          <a
+            class="pro-btn github"
+            href="https://github.com/AKASH2199SINGH"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+          <!-- Optional extras -->
+          <a
+            class="pro-btn x"
+            href="https://x.com/AKASHSI15223354"
+            target="_blank"
+            rel="noopener"
+            >X</a
+          >
+          <a class="pro-btn portfolio" href="#top">Portfolio</a>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills-section" id="skills" aria-label="Skills">
+        <div class="header">
+          <h3>Core</h3>
+          <h1>Skills</h1>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h4>Programming</h4>
+            <p>C, C++, JavaScript, Kotlin</p>
+          </div>
+          <div class="skill-card">
+            <h4>Web</h4>
+            <p>HTML, CSS, JavaScript</p>
+          </div>
+          <div class="skill-card">
+            <h4>Android</h4>
+            <p>Jetpack Compose, Room, Hilt, Dagger, Firebase Auth</p>
+          </div>
+          <div class="skill-card">
+            <h4>Data Science &amp; Machine Learning </h4>
+            <p>Python (NumPy, Pandas, Matplotlib, Seaborn, ......), R</p>
+          </div>
+          <div class="skill-card">
+            <h4>Databases</h4>
+            <p>SQL, Room Database, MySQL</p>
+          </div>
+          <div class="skill-card">
+            <h4>CS &amp; Tools</h4>
+            <p>
+              Operating Systems, Software Engineering, Git/GitHub, Computer
+              Network
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="projects-section" id="projects" aria-label="Projects">
+        <div class="header">
+          <h3>Selected</h3>
+          <h1>Projects</h1>
+        </div>
+
+        <div class="wrapper">
+          <!-- Android -->
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\notebook.webp"
+                alt="Note App"
+              />
+            </div>
+            <div class="project-content">
+              <p>Note App</p>
+              <div class="check-project">
+                <span class="stack">Kotlin • Room • Hilt/Dagger</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\weatherapp.webp"
+                alt="Weather App"
+              />
+            </div>
+            <div class="project-content">
+              <p>Weather Forecast App</p>
+              <div class="check-project">
+                <span class="stack">Kotlin • REST API</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\quiz app.jpg"
+                alt="JetTrivia"
+              />
+            </div>
+            <div class="project-content">
+              <p>JetTrivia (Quiz)</p>
+              <div class="check-project">
+                <span class="stack">Kotlin • Compose</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\capstone.jpg"
+                alt="Capstone Reader"
+              />
+            </div>
+            <div class="project-content">
+              <p>Capstone Online Reader</p>
+              <div class="check-project">
+                <span class="stack">Kotlin • Firebase Auth • Compose</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Web -->
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\mapty.jpg"
+                alt="Mapty"
+              />
+            </div>
+            <div class="project-content">
+              <p>Mapty — Real-time Location Tracker</p>
+              <div class="check-project">
+                <span class="stack">JavaScript • Geolocation</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\recipie.jpg"
+                alt="Forkify"
+              />
+            </div>
+            <div class="project-content">
+              <p>Forkify — Recipe Search</p>
+              <div class="check-project">
+                <span class="stack">JavaScript • API</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\bankist.jpg"
+                alt="Bankist"
+              />
+            </div>
+            <div class="project-content">
+              <p>Bankist — Banking UI (Sample)</p>
+              <div class="check-project">
+                <span class="stack">JavaScript</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\ai.jpg"
+                alt="Ai images "
+              />
+            </div>
+            <div class="project-content">
+              <p>Diaetes prediction </p>
+              <div class="check-project">
+                <span class="stack">Logistic Regression, Random Forest</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-container">
+              <img
+                class="project-image"
+                src="images\ai01.jpg"
+                alt="ai images"
+              />
+            </div>
+            <div class="project-content">
+              <p>CIFAR-10 Object Recognition using ResNet50</p>
+              <div class="check-project">
+                <span class="stack">numpy, pandas, matplotlib, seaborn</span>
+                <div class="links">
+                  <a href="#" class="link">Live</a>
+                  <a href="#" class="link">Code</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="education-section" id="education" aria-label="Education">
+        <div class="header">
+          <h3>Academics</h3>
+          <h1>Education</h1>
+        </div>
+        <div class="edu-list">
+          <div class="edu-item">
+            <h4>B.C.A., PSIT College of Higher Education</h4>
+            <p>
+              Chhatrapati Shahu Ji Maharaj University, Kanpur — 2026 • 77% (till
+              3rd Sem)
+            </p>
+          </div>
+          <div class="edu-item">
+            <h4>Intermediate, Shri Gandhi Smarak Inter College (UP Board)</h4>
+            <p>2019 • 77.6%</p>
+          </div>
+          <div class="edu-item">
+            <h4>
+              High School, Baba Vikas S.S.C.Y.B.C.P.B, Kushinagar (UP Board)
+            </h4>
+            <p>2017 • 88.33%</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section class="certs-section" id="certs" aria-label="Certifications">
+        <div class="header">
+          <h3>Credly</h3>
+          <h1>Certifications</h1>
+        </div>
+        <ul class="certs">
+          <li>NPTEL: Problem Solving through Programming in C</li>
+          <li>NPTEL: Data Science for Engineers</li>
+          <li>Udemy: Android Jetpack Compose (Kotlin)</li>
+          <li>Udemy: The Complete JavaScript Course</li>
+          <li>Udemy: Data Structures &amp; OOP with C++</li>
+          <li>Udemy: Kotlin for Beginners</li>
+          <li>Udemy: Fundamentals of Operating Systems</li>
+          <li>Udemy: R for Data Science</li>
+          <li>Udemy: working</li>
+          <li>Udemy: working</li>
+          <li>Udemy: working</li>
+          <li>Udemy: working</li>
+          <li>
+            Infosys Springboard: C, Rapid C++, Intro to Python, HTML5, CSS3,
+            Bootstrap
+          </li>
+          <li>CCC (NIELIT), AIEL English Certification</li>
+        </ul>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-label="Contact">
+        <div class="container">
+          <div class="header">
+            <h3>Get in touch</h3>
+            <h1>Contact</h1>
+          </div>
+
+          <div class="wrapper">
+            <div class="grp"><i>📧</i><span>caks8431@gmail.com</span></div>
+            <div class="grp"><i>📞</i><span>+91 83828 39831</span></div>
+            <div class="grp">
+              <i>📍</i><span>Kanpur, India • Remote/Worldwide</span>
+            </div>
+          </div>
+
+          <div class="footer">
+            <p>Let’s build something great together</p>
+            <a class="btn primary" href="mailto:caks8431@gmail.com"
+              >Say Hello</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
